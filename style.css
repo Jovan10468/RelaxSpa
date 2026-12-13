@@ -1,0 +1,229 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5eee5;
+    font-family: Arial, sans-serif;
+    color: #4b3628;
+}
+
+header {
+    background-color: #4b3628;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #d6b98c;
+    transition: 1s;
+    background-color: black;
+    padding: 10px;
+}
+
+.pocetna {
+    height: 400px;
+    background-image: url("images/massage.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 120px;
+    color:black;
+}
+
+.pocetna h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.pocetna p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.dugme {
+    background-color: #8b6848;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.dugme:hover {
+    background-color: #60442e;
+    transition: 0.5s;
+    background-color: black;
+}
+
+.o-nama {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.o-nama h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.o-nama p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #4b3628;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.naslov {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.naslov h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.naslov p {
+    font-size: 18px;
+}
+
+.masaze {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.kartica {
+    background-color: white;
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.kartica img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.kartica h3 {
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+.kartica p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.kartica h4 {
+    color: #8b6848;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.kartica:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+.kontakt {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.podaci {
+    background-color: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.podaci h3 {
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+.podaci p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.forma {
+    background-color: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.forma h3 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.forma form {
+    display: flex;
+    flex-direction: column;
+}
+
+.forma label {
+    margin-bottom: 8px;
+}
+
+.forma input,
+.forma textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.forma textarea {
+    height: 120px;
+}
+
+.forma button {
+    background-color: #8b6848;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.forma button:hover {
+    background-color: #60442e;
+}
